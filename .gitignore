@@ -11,3 +11,4 @@ coverage/
 .next/
 .open-next/
 tsconfig.tsbuildinfo
+next-env.d.ts
